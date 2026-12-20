@@ -1,0 +1,11 @@
+.env
+.env.*
+*.log
+logs/
+.cache/
+__pycache__/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+preview.txt
