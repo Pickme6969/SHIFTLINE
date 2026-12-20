@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.env.*
+*.log
+logs/
+.cache/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+preview.txt
+Dockerfile
+.dockerignore
+README.md
